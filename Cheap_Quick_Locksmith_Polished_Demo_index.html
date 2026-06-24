@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cheap & Quick Locksmith | 24/7 Locksmith in Milwaukee, WI</title>
+<meta name="description" content="Demo website for Cheap & Quick Locksmith in Milwaukee, WI. 24/7 emergency locksmith service for car lockouts, home lockouts, rekeys, lock changes, and commercial locksmith needs." />
+<style>
+:root{
+  --black:#0b0f17;
+  --dark:#111827;
+  --gray:#667085;
+  --light:#f5f7fb;
+  --white:#ffffff;
+  --yellow:#ffd43b;
+  --gold:#f4b400;
+  --orange:#ff7a1a;
+  --green:#18a058;
+  --border:#e6e8ef;
+  --shadow:0 24px 70px rgba(15,23,42,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--black);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:auto}
+.top-alert{background:var(--yellow);color:#111;font-weight:900;text-align:center;padding:9px 14px;font-size:14px}
+.header{position:sticky;top:0;z-index:50;background:rgba(11,15,23,.96);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--yellow),var(--orange));display:grid;place-items:center;color:#111;font-weight:1000;box-shadow:0 12px 30px rgba(255,212,59,.28)}
+.logo strong{display:block;font-size:18px;line-height:1.1}
+.logo span{display:block;color:#b9c0cf;font-size:12px;font-weight:700}
+.nav-links{display:flex;align-items:center;gap:24px;font-weight:800;font-size:14px}
+.nav-links a{color:#e5e7eb}
+.nav-links a:hover{color:var(--yellow)}
+.nav-call{background:var(--yellow);color:#111!important;padding:11px 18px;border-radius:999px;box-shadow:0 14px 28px rgba(255,212,59,.2)}
+.hero{position:relative;overflow:hidden;color:#fff;background:
+linear-gradient(120deg,rgba(11,15,23,.96),rgba(11,15,23,.78)),
+url('https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1600&q=80') center/cover;
+padding:88px 0 74px}
+.hero:before{content:"";position:absolute;inset:auto -180px -180px auto;width:520px;height:520px;border-radius:50%;background:rgba(255,212,59,.18);filter:blur(20px)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:9px 13px;border-radius:999px;color:#fff;font-weight:900;font-size:13px;margin-bottom:18px}
+.badge span{width:9px;height:9px;background:var(--green);border-radius:50%;box-shadow:0 0 0 6px rgba(24,160,88,.16)}
+h1{font-size:clamp(44px,6.8vw,82px);line-height:.92;letter-spacing:-.06em;margin:0 0 20px}
+.hero p{font-size:20px;color:#d8deea;max-width:710px;margin:0 0 28px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:15px 22px;font-weight:1000;border:2px solid transparent;cursor:pointer;font-size:15px}
+.btn-primary{background:linear-gradient(135deg,var(--yellow),var(--orange));color:#111;box-shadow:0 16px 34px rgba(255,122,26,.25)}
+.btn-secondary{border-color:rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.06)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:720px}
+.trust div{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.08);padding:18px;border-radius:20px}
+.trust strong{display:block;font-size:28px;color:#fff;line-height:1}
+.trust small{color:#c4cad6;font-weight:800}
+.dispatch-card{background:#fff;color:#111;border-radius:32px;padding:28px;box-shadow:var(--shadow);position:relative}
+.dispatch-card:before{content:"";position:absolute;inset:0;border-radius:32px;padding:2px;background:linear-gradient(135deg,var(--yellow),transparent 45%,var(--orange));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.status{background:#eafaf1;color:#137b42;padding:8px 12px;border-radius:999px;font-weight:1000;font-size:13px}
+.rating{font-weight:1000;color:#f2a900}
+.dispatch-card h2{font-size:31px;line-height:1.05;margin:0 0 12px;letter-spacing:-.03em}
+.dispatch-list{display:grid;gap:12px;margin:22px 0}
+.dispatch-list div{display:flex;gap:12px;align-items:flex-start;background:#f7f8fb;border:1px solid var(--border);padding:13px;border-radius:16px}
+.check{background:#111;color:var(--yellow);width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:0 0 26px;font-weight:1000}
+.call-box{background:#111827;color:#fff;border-radius:22px;padding:18px;margin-top:18px}
+.call-box small{color:#b8c0cf;font-weight:800}
+.call-box a{display:block;font-size:30px;font-weight:1000;color:var(--yellow);line-height:1.1;margin-top:4px}
+.quick-strip{background:var(--yellow);color:#111}
+.quick-strip .container{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;text-align:center;padding:17px 0;font-weight:1000}
+.section{padding:86px 0}
+.section-light{background:var(--light)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px}
+.kicker{color:var(--orange);text-transform:uppercase;letter-spacing:.09em;font-weight:1000;font-size:13px;margin:0 0 8px}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.02;letter-spacing:-.045em;margin:0}
+.section-head p{max-width:500px;color:var(--gray);font-weight:650}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service-card{background:#fff;border:1px solid var(--border);border-radius:26px;padding:25px;box-shadow:0 12px 36px rgba(15,23,42,.06);transition:.2s}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.icon{width:55px;height:55px;border-radius:18px;background:linear-gradient(135deg,#fff2a8,#ffcc4d);display:grid;place-items:center;font-size:28px;margin-bottom:16px}
+.service-card h3{font-size:22px;margin:0 0 8px}
+.service-card p{color:var(--gray);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.photo-card{min-height:480px;border-radius:34px;background:
+linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.52)),
+url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=80') center/cover;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.photo-badge{position:absolute;left:24px;bottom:24px;background:#fff;border-radius:24px;padding:20px;width:min(350px,calc(100% - 48px));box-shadow:var(--shadow)}
+.photo-badge strong{display:block;font-size:24px}
+.photo-badge span{color:var(--gray);font-weight:700}
+.benefits{display:grid;gap:15px;margin-top:24px}
+.benefit{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--border);border-radius:20px;padding:17px;background:#fff}
+.benefit b{display:block;font-size:18px}
+.benefit p{margin:2px 0 0;color:var(--gray)}
+.area-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.area-card{background:#111827;color:#fff;border-radius:30px;padding:32px;box-shadow:var(--shadow)}
+.area-card p{color:#c4cad6}
+.city-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.city-pills span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.12);padding:10px 13px;border-radius:999px;font-weight:900}
+.map-placeholder{border-radius:30px;background:
+linear-gradient(135deg,rgba(255,212,59,.9),rgba(255,122,26,.86)),
+url('https://images.unsplash.com/photo-1574636332401-dcff6770881d?auto=format&fit=crop&w=1200&q=80') center/cover;min-height:360px;display:flex;align-items:end;padding:28px;box-shadow:var(--shadow)}
+.map-box{background:#fff;border-radius:24px;padding:20px;max-width:390px}
+.map-box strong{display:block;font-size:24px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{background:#fff;border:1px solid var(--border);border-radius:26px;padding:24px;box-shadow:0 12px 36px rgba(15,23,42,.06)}
+.stars{color:#f0aa00;font-weight:1000;letter-spacing:2px}
+.review p{color:#3d4656;font-weight:650}
+.review cite{font-style:normal;color:var(--gray);font-weight:900}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.faq details{background:#fff;border:1px solid var(--border);border-radius:22px;padding:20px}
+.faq summary{font-weight:1000;cursor:pointer}
+.faq p{color:var(--gray);margin-bottom:0}
+.quote{background:
+radial-gradient(circle at top left,rgba(255,212,59,.24),transparent 32%),
+linear-gradient(135deg,#0b0f17,#151c2b);color:#fff}
+.quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:start}
+.quote p{color:#c4cad6;font-size:18px}
+.contact-panel{display:grid;gap:12px;margin-top:24px}
+.contact-panel a,.contact-panel span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:15px;font-weight:900}
+.form{background:#fff;color:#111;border-radius:30px;padding:28px;box-shadow:var(--shadow);display:grid;gap:14px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-weight:1000;font-size:14px}
+input,select,textarea{width:100%;margin-top:6px;border:1px solid var(--border);border-radius:15px;padding:14px;font:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--orange);box-shadow:0 0 0 4px rgba(255,122,26,.12)}
+textarea{min-height:120px;resize:vertical}
+.form .btn{width:100%;border:none}
+.demo-note{background:#fff9d8;border:1px solid #ffe58a;color:#5e4500;padding:13px;border-radius:16px;font-size:13px;font-weight:800}
+.footer{background:#070a10;color:#fff;padding:36px 0 88px}
+.footer-grid{display:flex;justify-content:space-between;gap:24px}
+.footer p,.footer a{color:#aeb6c5}
+.footer-links{display:flex;gap:18px;font-weight:900}
+.mobile-cta{display:none}
+@media(max-width:950px){
+  .nav-links a:not(.nav-call){display:none}
+  .hero-grid,.split,.area-grid,.quote-grid{grid-template-columns:1fr}
+  .services,.reviews{grid-template-columns:1fr 1fr}
+  .quick-strip .container,.trust{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .top-alert{font-size:12px}
+  .logo strong{font-size:15px}
+  .hero{padding:56px 0 42px}
+  .services,.reviews,.faq,.form-row{grid-template-columns:1fr}
+  .section{padding:62px 0}
+  .section-head{display:block}
+  .dispatch-card{padding:22px;border-radius:24px}
+  .photo-card{min-height:380px}
+  .footer-grid{display:grid}
+  .footer-links{display:grid}
+  .mobile-cta{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:100;box-shadow:0 -12px 30px rgba(0,0,0,.16)}
+  .mobile-cta a{padding:16px 10px;text-align:center;font-weight:1000}
+  .mobile-cta a:first-child{background:#111827;color:#fff}
+  .mobile-cta a:last-child{background:var(--yellow);color:#111}
+}
+</style>
+</head>
+<body>
+
+<div class="top-alert">Demo Concept: 24/7 Milwaukee locksmith website built to turn emergency searches into phone calls.</div>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="#home">
+      <div class="logo-mark">C&Q</div>
+      <div>
+        <strong>Cheap & Quick Locksmith</strong>
+        <span>Milwaukee, Wisconsin</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#areas">Service Area</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Quote</a>
+      <a class="nav-call" href="tel:+14145551234">Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="badge"><span></span> Available 24/7 for emergency lockouts</div>
+      <h1>Locked out in Milwaukee? We get you back in fast.</h1>
+      <p>Cheap & Quick Locksmith helps drivers, homeowners, renters, and local businesses with fast mobile locksmith service across Milwaukee and surrounding areas.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+14145551234">📞 Call Now</a>
+        <a class="btn btn-secondary" href="#quote">Request a Quote</a>
+      </div>
+      <div class="trust">
+        <div><strong>4.9★</strong><small>Google Rating</small></div>
+        <div><strong>30+</strong><small>Customer Reviews</small></div>
+        <div><strong>24/7</strong><small>Emergency Service</small></div>
+      </div>
+    </div>
+
+    <aside class="dispatch-card">
+      <div class="card-top">
+        <span class="status">Mobile Locksmith</span>
+        <span class="rating">★★★★★</span>
+      </div>
+      <h2>Fast help for lockouts, rekeys & lock changes.</h2>
+      <div class="dispatch-list">
+        <div><span class="check">✓</span><span><b>Car lockouts</b><br>Keys locked in vehicle, lost keys, ignition/key help.</span></div>
+        <div><span class="check">✓</span><span><b>Home lockouts</b><br>Entry help, lock repairs, deadbolt changes, rekeys.</span></div>
+        <div><span class="check">✓</span><span><b>Business locksmith</b><br>Office, storefront, commercial door and lock service.</span></div>
+      </div>
+      <div class="call-box">
+        <small>Emergency locksmith line</small>
+        <a href="tel:+14145551234">(414) 555-1234</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="quick-strip">
+  <div class="container">
+    <span>Car Lockouts</span>
+    <span>House Lockouts</span>
+    <span>Rekey Service</span>
+    <span>Lock Changes</span>
+    <span>Commercial Locks</span>
+  </div>
+</section>
+
+<section id="services" class="section section-light">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Locksmith Services</p>
+        <h2>Built around the calls customers need right now.</h2>
+      </div>
+      <p>This layout focuses on emergency searches, trust, and quick contact — exactly what a locksmith website needs to convert visitors into phone calls.</p>
+    </div>
+
+    <div class="services">
+      <article class="service-card">
+        <div class="icon">🚗</div>
+        <h3>Automotive Locksmith</h3>
+        <p>Vehicle lockouts, lost keys, key fob help, broken key extraction, and ignition-related locksmith help.</p>
+      </article>
+      <article class="service-card">
+        <div class="icon">🏠</div>
+        <h3>Residential Locksmith</h3>
+        <p>Home lockouts, rekeying, lock changes, deadbolt installs, and security upgrades after moving.</p>
+      </article>
+      <article class="service-card">
+        <div class="icon">🏢</div>
+        <h3>Commercial Locksmith</h3>
+        <p>Storefront locks, office lockouts, business rekeys, lock repair, and secure entry solutions.</p>
+      </article>
+      <article class="service-card">
+        <div class="icon">⚡</div>
+        <h3>Emergency Lockouts</h3>
+        <p>24/7 mobile locksmith support for urgent situations where customers need a fast response.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="section">
+  <div class="container split">
+    <div class="photo-card">
+      <div class="photo-badge">
+        <strong>Trusted local locksmith help</strong>
+        <span>Designed to make Cheap & Quick look professional, reliable, and easy to contact.</span>
+      </div>
+    </div>
+    <div>
+      <p class="kicker">Why Choose Us</p>
+      <h2>Clear, fast, and local service customers can trust.</h2>
+      <p style="color:var(--gray);font-weight:650">When someone is locked out, they do not want to hunt around. This site gives them the main answers fast: who to call, what services are offered, and why they can trust the business.</p>
+      <div class="benefits">
+        <div class="benefit"><span class="check">✓</span><div><b>Click-to-call focused</b><p>Phone buttons are placed throughout the site so emergency customers can call immediately.</p></div></div>
+        <div class="benefit"><span class="check">✓</span><div><b>Milwaukee service area</b><p>Local copy helps position the business for nearby customers searching for locksmith help.</p></div></div>
+        <div class="benefit"><span class="check">✓</span><div><b>Trust before price</b><p>Reviews, rating, 24/7 service, and clear services are highlighted before asking for a quote.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" class="section section-light">
+  <div class="container area-grid">
+    <div class="area-card">
+      <p class="kicker">Service Area</p>
+      <h2>Serving Milwaukee and nearby communities.</h2>
+      <p>Customers can quickly see that the business is local and available in the areas they are most likely searching from.</p>
+      <div class="city-pills">
+        <span>Milwaukee</span><span>West Allis</span><span>Wauwatosa</span><span>Greenfield</span><span>Shorewood</span><span>Glendale</span><span>Bay View</span><span>South Milwaukee</span>
+      </div>
+    </div>
+    <div class="map-placeholder">
+      <div class="map-box">
+        <strong>Mobile locksmith near you</strong>
+        <p style="color:var(--gray);font-weight:700">Replace this section with a real Google Map once the owner confirms the service address or service-area listing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Customer Reputation</p>
+        <h2>Strong reviews should be front and center.</h2>
+      </div>
+      <p>These are placeholder review cards for the demo. Replace them with real Google reviews if the business gives approval.</p>
+    </div>
+    <div class="reviews">
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Fast response and professional service. Got me back into my car quickly.”</p>
+        <cite>— Google Customer</cite>
+      </article>
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Very fair, quick, and easy to communicate with. Would recommend.”</p>
+        <cite>— Google Customer</cite>
+      </article>
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Helped me late at night when I was locked out. Great service.”</p>
+        <cite>— Google Customer</cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Questions</p>
+        <h2>Locksmith FAQ</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Are you available 24/7?</summary>
+        <p>This demo positions the business as a 24/7 locksmith. Confirm their exact availability before publishing.</p>
+      </details>
+      <details>
+        <summary>Do you help with car lockouts?</summary>
+        <p>Yes, the site is built to highlight automotive lockout calls because those are high-intent emergency customers.</p>
+      </details>
+      <details>
+        <summary>Can you rekey a house or business?</summary>
+        <p>The demo includes residential and commercial rekeying sections for customers who moved, lost keys, or need new access control.</p>
+      </details>
+      <details>
+        <summary>What areas do you serve?</summary>
+        <p>The demo lists Milwaukee and nearby areas. Final areas should be confirmed with the owner.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="section quote">
+  <div class="container quote-grid">
+    <div>
+      <p class="kicker">Get Help Fast</p>
+      <h2>Need a locksmith right now?</h2>
+      <p>Call for emergency help or send a quick quote request. This section is designed to turn visitors into calls, especially on mobile.</p>
+      <div class="contact-panel">
+        <a href="tel:+14145551234">📞 Call: (414) 555-1234</a>
+        <span>📍 Milwaukee, WI & surrounding areas</span>
+        <span>🕒 Emergency service available 24/7</span>
+      </div>
+    </div>
+
+    <form class="form" action="mailto:example@email.com" method="post" enctype="text/plain">
+      <div class="demo-note">Demo note: replace the phone number, email, reviews, and service details before going live.</div>
+      <div class="form-row">
+        <label>Name
+          <input type="text" name="name" placeholder="Your name" />
+        </label>
+        <label>Phone
+          <input type="tel" name="phone" placeholder="Your phone number" />
+        </label>
+      </div>
+      <label>Service Needed
+        <select name="service">
+          <option>Car lockout</option>
+          <option>House lockout</option>
+          <option>Rekey service</option>
+          <option>Lock change</option>
+          <option>Commercial locksmith</option>
+          <option>Other locksmith service</option>
+        </select>
+      </label>
+      <label>Message
+        <textarea name="message" placeholder="Tell us what happened and where you are located"></textarea>
+      </label>
+      <button class="btn btn-primary" type="submit">Request Quote</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Cheap & Quick Locksmith</strong>
+      <p>Premium demo website concept for a Milwaukee locksmith business.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+      <a href="#quote">Quote</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:+14145551234">Call Now</a>
+  <a href="#quote">Get Quote</a>
+</div>
+
+</body>
+</html>
